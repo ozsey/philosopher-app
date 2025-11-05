@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Philosophers</string>
+    <string name="philosophers">12 Mind Masters.</string>
+    <string name="about">About</string>
+    <string name="home">Home</string>
+    <string name="features">Features</string>
+    <string name="detail">Detail</string>
+
+    <!-- About Page -->
+    <string name="profile_photo">Profile Photo</string>
+    <string name="developer_name">Hosea Nicolas A. N. P. Putra</string>
+    <string name="developer_email">hoseanicoasanpp@gmail.com</string>
+    <string name="about_description">This simple app was created as the final submission for the course "Learning to Build Android Apps for Beginners". It demonstrates my understanding of basic Android app development.</string>
+    <string name="dicoding_android_beginner">Dicoding - Android Developer Submission</string>
+
+    <!-- Detail Page -->
+    <string name="philosopher_image">Philosopher Image</string>
+    <string name="philosopher_name">Philosopher Name</string>
+    <string name="philosopher_era">Era</string>
+    <string name="philosopher_overview">Overview</string>
+    <string name="born">Born:</string>
+    <string name="nationality">Nationality:</string>
+    <string name="known_for">Known for:</string>
+
+    <!-- Features Page -->
+    <string name="app_features_title">Fitur Aplikasi</string>
+    <string name="features_intro">Fitur yang harus ada pada aplikasi:</string>
+
+    <string name="feature_1_title">1. Halaman Utama</string>
+    <string name="feature_1_subtitle">Syarat:</string>
+    <string name="feature_1_desc">• Menampilkan gambar dalam format List dengan jumlah minimal 10 item yang berbeda.\n• Gunakan RecyclerView untuk menyusun listnya.\n• Informasi yang ditampilkan mengandung:\n  - Judul dari artikel\n  - Overview dari artikel (opsional)\n• Memunculkan halaman detail ketika salah satu item ditekan.\n  (Gunakan handler click pada setiap item RecyclerView)</string>
+
+    <string name="feature_2_title">2. Halaman Detail</string>
+    <string name="feature_2_subtitle">Syarat:</string>
+    <string name="feature_2_desc">• Menampilkan gambar dan informasi yang relevan pada halaman detail.\n• Informasi yang relevan mencakup kesamaan informasi yang ditampilkan pada halaman utama dengan halaman detail:\n  - Terdapat judul dan gambar yang sesuai dengan list.\n  - Terdapat kalimat deskripsi yang lebih panjang atau informasi tambahan lainnya.\n• Gunakan ScrollView supaya konten tetap dapat dilihat ketika aplikasi dirotasi.</string>
+
+    <string name="feature_3_title">3. Halaman About</string>
+    <string name="feature_3_subtitle">Syarat:</string>
+    <string name="feature_3_desc">• Menampilkan foto diri, nama, dan email yang terdaftar di Dicoding.\n• Dalam mengakses halaman about, pastikan terdapat tombol yang bisa digunakan untuk mengakses halamannya.\n• Untuk cara mengaksesnya, kamu bisa mengimplementasikan:\n  - Dengan menambahkan elemen View khusus (bisa option menu, tombol, atau tab) yang mengandung ID \"about_page\".</string>
+</resources>
